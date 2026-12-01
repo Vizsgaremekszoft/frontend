@@ -1,85 +1,107 @@
-<table class="table mt-3">
-    <thead>
+<table class="table table-bordered table-striped">
+  <thead>
+    <tr>
+      <th>Szolgáltatás</th>
+      <th>Rövid</th>
+      <th>Közepes</th>
+      <th>Hosszú</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    @for (service of groupedServices(); track service.name) {
+      @if (service.stype == "női") {
         <tr>
-            <th>Név</th>
-            <th>Rövid</th>
-            <th>Közepes</th>
-            <th>Hosszú</th>
+          <td>{{ service.name }}</td>
+
+          @if (service.single) {
+            <td colspan="3" class="single-price text-center">
+              {{ service.single.price }} Ft
+            </td>
+          } @else {
+            <td>{{ service.short?.price }} Ft</td>
+            <td>{{ service.medium?.price }} Ft</td>
+            <td>{{ service.long?.price }} Ft</td>
+          }
         </tr>
-    </thead>
-    <tbody>
-        @for (ser of services() ; track ser.id){
-            @if(ser.stype == "női"){
-        <tr>
-            <td>{{ser.name}}</td>
-        </tr>
-        }
-        }
-    </tbody>
+      }
+    }
+  </tbody>
 </table>
 
-<table class="table mt-3">
+<!-- ------------------------------------------------------------------------------------ -->
+
+<table class="table table-bordered table-striped">
+  <thead>
+    <tr>
+      <th>Szolgáltatás</th>
+      <th>Rövid</th>
+      <th>Közepes</th>
+      <th>Hosszú</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    @for (service of groupedServices(); track service.name) {
+      @if (service.stype == "férfi") {
+        <tr>
+          <td>{{ service.name }}</td>
+
+          @if (service.single) {
+            <td colspan="3" class="single-price text-center">
+              {{ service.single.price }} Ft
+            </td>
+          } @else {
+            <td>{{ service.short?.price }} Ft</td>
+            <td>{{ service.medium?.price }} Ft</td>
+            <td>{{ service.long?.price }} Ft</td>
+          }
+        </tr>
+      }
+    }
+  </tbody>
+</table>
+
+<!-- ------------------------------------------------------------------------------------ -->
+
+
+<table class="table table-bordered table-striped">
+  <thead>
+    <tr>
+      <th>Szolgáltatás</th>
+      <th>Rövid</th>
+      <th>Közepes</th>
+      <th>Hosszú</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    @for (service of groupedServices(); track service.name) {
+      @if (service.stype == "festés") {
+        <tr>
+          <td>{{ service.name }}</td>
+
+          @if (service.single) {
+            <td colspan="3" class="single-price text-center">
+              {{ service.single.price }} Ft
+            </td>
+          } @else {
+            <td>{{ service.short?.price }} Ft</td>
+            <td>{{ service.medium?.price }} Ft</td>
+            <td>{{ service.long?.price }} Ft</td>
+          }
+        </tr>
+      }
+    }
+  </tbody>
+</table>
+
+<!-- ------------------------------------------------------------------------------------ -->
+
+<table class="table table-bordered table-striped">
     <thead>
         <tr>
-            <th>Név</th>
-            <th>Leírás</th>
-            <th>Árak</th>
-        </tr>
-    </thead>
-    <tbody>
-        @for (ser of services() ; track ser.id){
-            @if(ser.stype == "férfi"){
-        <tr>
-            <td>{{ser.name}}</td>
-            <td>{{ser.description}}</td>
-            <td>{{ser.price}}</td>
-        </tr>
-        }
-        }
-    </tbody>
-<table class="table mt-3">
-    <thead>
-        <tr>
-            <th>Név</th>
-            <th>Leírás</th>
-            <th>Árak</th>
-        </tr>
-    </thead>
-    <tbody>
-        @for (ser of services() ; track ser.id){
-            @if(ser.stype == "alkalmi"){
-        <tr>
-            <td>{{ser.name}}</td>
-            <td>{{ser.description}}</td>
-            <td>{{ser.price}}</td>
-        </tr>
-        }
-        }
-    </tbody>
-<table class="table mt-3">
-    <thead>
-        <tr>
-            <th>Név</th>
-            <th>Leírás</th>
-            <th>Árak</th>
-        </tr>
-    </thead>
-    <tbody>
-        @for (ser of services() ; track ser.id){
-            @if(ser.stype == "festés"){
-        <tr>
-            <td>{{ser.name}}</td>
-            <td>{{ser.description}}</td>
-            <td>{{ser.price}}</td>
-        </tr>
-        }
-        }
-    </tbody>
-<table class="table mt-3">
-    <thead>
-        <tr>
-            <th>Név</th>
-            <th>Leírás</th>
+            <th>Szolgáltatás</th>
             <th>Árak</th>
         </tr>
     </thead>
@@ -88,13 +110,29 @@
             @if(ser.stype == "fonás"){
         <tr>
             <td>{{ser.name}}</td>
-            <td>{{ser.description}}</td>
             <td>{{ser.price}}</td>
         </tr>
         }
         }
     </tbody>
-    
+</table>
+<!-- ------------------------------------------------------------------------------------ -->
 
-
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Szolgáltatás</th>
+            <th>Árak</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for (ser of services() ; track ser.id){
+            @if(ser.stype == "alkalmi"){
+        <tr>
+            <td>{{ser.name}}</td>
+            <td>{{ser.price}}</td>
+        </tr>
+        }
+        }
+    </tbody>
 </table>
