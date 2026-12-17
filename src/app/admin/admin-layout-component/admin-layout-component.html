@@ -1,0 +1,27 @@
+<nav class="navbar navbar-expand-md salon-nav">
+  <div class="container-fluid">
+
+    <!-- Mobilon a menü gomb-->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+      aria-controls="navbarMenu" aria-expanded="false" aria-label="Menü megnyitása">
+
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-center" id="navbarMenu">
+
+      <div class="navbar-nav">
+        <a routerLink="home" class="nav-link">Kezdőlap</a>
+        <a routerLink="price" class="nav-link">Árak kezelése</a>
+        <a routerLink="gallery" class="nav-link">Galléria Kezelése</a>
+        <a routerLink="review" class="nav-link">Vélemények</a>
+        <a routerLink="reserve" class="nav-link">Időpontfoglalás Kezelése</a>
+      </div>
+
+    </div>
+  </div>
+</nav>
+
+<main>
+    <router-outlet></router-outlet>
+</main>

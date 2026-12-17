@@ -1,0 +1,11 @@
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-admin-review-component',
+  imports: [],
+  templateUrl: './admin-review-component.html',
+  styleUrl: './admin-review-component.css',
+})
+export class AdminReviewComponent {
+
+}
