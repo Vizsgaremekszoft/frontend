@@ -1,3 +1,5 @@
+<div id="noi-arak">
+<h2 class="price-title">Női Szolgáltatások</h2>
 <table class="table table-bordered table-striped">
   <thead>
     <tr>
@@ -9,28 +11,29 @@
   </thead>
 
   <tbody>
-    @for (service of groupedServices(); track service.name) {
-      @if (service.stype == "női") {
+    @for (item of groupedItems(); track item.name) {
+      @if (item.stype == "női") {
         <tr>
-          <td>{{ service.name }}</td>
+          <td>{{ item.name }}</td>
 
-          @if (service.single) {
+          @if (item.single) {
             <td colspan="3" class="single-price text-center">
-              {{ service.single.price }} Ft
+              {{ item.single.price }} Ft
             </td>
           } @else {
-            <td>{{ service.short?.price }} Ft</td>
-            <td>{{ service.medium?.price }} Ft</td>
-            <td>{{ service.long?.price }} Ft</td>
+            <td>{{ item.short?.price }} Ft</td>
+            <td>{{ item.medium?.price }} Ft</td>
+            <td>{{ item.long?.price }} Ft</td>
           }
         </tr>
       }
     }
   </tbody>
 </table>
-
+</div>
 <!-- ------------------------------------------------------------------------------------ -->
-
+<div id="ferfi-arak">
+<h2 class="price-title">Férfi Szolgáltatások</h2>
 <table class="table table-bordered table-striped">
   <thead>
     <tr>
@@ -42,29 +45,30 @@
   </thead>
 
   <tbody>
-    @for (service of groupedServices(); track service.name) {
-      @if (service.stype == "férfi") {
+    @for (item of groupedItems(); track item.name) {
+      @if (item.stype == "férfi") {
         <tr>
-          <td>{{ service.name }}</td>
+          <td>{{ item.name }}</td>
 
-          @if (service.single) {
+          @if (item.single) {
             <td colspan="3" class="single-price text-center">
-              {{ service.single.price }} Ft
+              {{ item.single.price }} Ft
             </td>
           } @else {
-            <td>{{ service.short?.price }} Ft</td>
-            <td>{{ service.medium?.price }} Ft</td>
-            <td>{{ service.long?.price }} Ft</td>
+            <td>{{ item.short?.price }} Ft</td>
+            <td>{{ item.medium?.price }} Ft</td>
+            <td>{{ item.long?.price }} Ft</td>
           }
         </tr>
       }
     }
   </tbody>
 </table>
-
+</div>
 <!-- ------------------------------------------------------------------------------------ -->
 
-
+<div id="festes-arak">
+<h2 class="price-title">Vegyi Szolgáltatások</h2>
 <table class="table table-bordered table-striped">
   <thead>
     <tr>
@@ -76,28 +80,29 @@
   </thead>
 
   <tbody>
-    @for (service of groupedServices(); track service.name) {
-      @if (service.stype == "festés") {
+    @for (item of groupedItems(); track item.name) {
+      @if (item.stype == "festés") {
         <tr>
-          <td>{{ service.name }}</td>
+          <td>{{ item.name }}</td>
 
-          @if (service.single) {
+          @if (item.single) {
             <td colspan="3" class="single-price text-center">
-              {{ service.single.price }} Ft
+              {{ item.single.price }} Ft
             </td>
           } @else {
-            <td>{{ service.short?.price }} Ft</td>
-            <td>{{ service.medium?.price }} Ft</td>
-            <td>{{ service.long?.price }} Ft</td>
+            <td>{{ item.short?.price }} Ft</td>
+            <td>{{ item.medium?.price }} Ft</td>
+            <td>{{ item.long?.price }} Ft</td>
           }
         </tr>
       }
     }
   </tbody>
 </table>
-
+</div>
 <!-- ------------------------------------------------------------------------------------ -->
-
+<div id="fonas-arak">
+<h2 class="price-title">Fonások</h2>
 <table class="table table-bordered table-striped">
     <thead>
         <tr>
@@ -106,18 +111,20 @@
         </tr>
     </thead>
     <tbody>
-        @for (ser of services() ; track ser.id){
-            @if(ser.stype == "fonás"){
+        @for (item of items() ; track item.id){
+            @if(item.stype == "fonás"){
         <tr>
-            <td>{{ser.name}}</td>
-            <td>{{ser.price}}</td>
+            <td>{{item.name}} Ft</td>
+            <td>{{item.price}} Ft</td>
         </tr>
         }
         }
     </tbody>
 </table>
+</div>
 <!-- ------------------------------------------------------------------------------------ -->
-
+<div id="alkalmi-arak">
+<h2 class="price-title">Alkalmi Szolgáltatások</h2>
 <table class="table table-bordered table-striped">
     <thead>
         <tr>
@@ -126,13 +133,14 @@
         </tr>
     </thead>
     <tbody>
-        @for (ser of services() ; track ser.id){
-            @if(ser.stype == "alkalmi"){
+        @for (item of items() ; track item.id){
+            @if(item.stype == "alkalmi"){
         <tr>
-            <td>{{ser.name}}</td>
-            <td>{{ser.price}}</td>
+            <td>{{item.name}} Ft</td>
+            <td>{{item.price}} Ft</td>
         </tr>
         }
         }
     </tbody>
 </table>
+</div>

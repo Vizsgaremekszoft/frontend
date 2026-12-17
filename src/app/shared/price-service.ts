@@ -1,20 +1,18 @@
 import { HttpClient } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
-import { ServiceModel } from './service.model';
+import { PriceModel } from './price-model';
 
 @Injectable({
-    providedIn: 'root',
+  providedIn: 'root',
 })
-export class ServicesService {
+export class PriceService {
     http = inject(HttpClient)
     host = 'http://localhost:8000/api'
 
-    getServices() {
+    getItems() {
         const url = this.host + '/services'
         const token = localStorage.getItem('token')
         const headers = { Authorization: `Bearer ${token}` }
-        return this.http.get<ServiceModel[]>(url, { headers });
+        return this.http.get<PriceModel[]>(url, { headers });
     }
-
-
 }

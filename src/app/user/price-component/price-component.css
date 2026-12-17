@@ -1,0 +1,133 @@
+
+
+#noi-arak,
+#ferfi-arak,
+#festes-arak,
+#fonas-arak,
+#alkalmi-arak {
+  max-width: 1000px;
+  margin: 55px auto;
+  padding: 25px;
+  background: #fffaf5;
+  border: 1px solid #dfc5a5;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  scroll-margin-top: 100px;
+}
+td{
+  color: #9a672e;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.price-title{
+    text-align: center;
+    padding-bottom: 20px;
+    color: #7a1919;
+}
+
+
+.table {
+  width: 100%;
+  margin-bottom: 0;
+  border-collapse: collapse;
+  color: #49352c;
+  background: #fffaf5;
+  font-size: 15px;
+}
+
+.table thead th {
+  background: #7a1919;
+  color: #fff8ef;
+  padding: 17px 15px;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border: 1px solid #8e3932;
+}
+
+.table tbody td:first-child {
+  font-weight: 600;
+  color: #7a1919;
+}
+
+
+.table tbody td {
+  padding: 15px;
+  border: 1px solid #ead8c5;
+  vertical-align: middle;
+}
+
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: #f7eee5;
+}
+
+.table-striped tbody tr:nth-of-type(even) {
+  background-color: #fffaf5;
+}
+
+.table tbody tr {
+  transition: background-color 0.25s ease;
+}
+
+.table tbody tr:hover {
+  background-color: #efdfcc;
+}
+
+.table-bordered {
+  border: 1px solid #dfc5a5;
+}
+
+.table-bordered th,
+.table-bordered td {
+  border: 1px solid #dfc5a5;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+@media (max-width: 768px) {
+  #noi-arak,
+  #ferfi-arak,
+  #festes-arak,
+  #fonas-arak,
+  #alkalmi-arak {
+    margin: 30px 12px;
+    padding: 15px;
+  }
+
+  .table {
+    font-size: 13px;
+  }
+
+  .table thead th,
+  .table tbody td {
+    padding: 11px 8px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  #noi-arak,
+  #ferfi-arak,
+  #festes-arak,
+  #fonas-arak,
+  #alkalmi-arak {
+    padding: 10px;
+    overflow-x: auto;
+  }
+
+  .table {
+    min-width: 420px;
+    font-size: 12px;
+  }
+
+  .table thead th,
+  .table tbody td {
+    padding: 10px 7px;
+  }
+}

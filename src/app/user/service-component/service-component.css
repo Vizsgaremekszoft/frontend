@@ -1,0 +1,132 @@
+
+.services-section {
+  padding: 90px 20px;
+  background-color: #7a1919;
+  font-family: inherit;
+}
+
+.services-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.services-header {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 55px;
+}
+
+.services-subtitle {
+  color: #e4c49a;
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.services-header h2 {
+  font-size: clamp(32px, 5vw, 48px);
+  color: #fff8ef;
+  margin: 15px 0;
+  font-weight: 500;
+}
+
+.services-header p {
+  color: #ead4c7;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  background: #fffaf5;
+  padding: 38px 28px;
+  border: 1px solid #dfc5a5;
+  border-radius: 6px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 320px;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  border-color: #d5ad76;
+}
+
+.service-number {
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  color: #c9a77f;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.service-icon {
+  color: #9a672e;
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  color: #7a1919;
+  font-size: 22px;
+  font-weight: 500;
+  margin: 0 0 14px;
+}
+
+.service-card p {
+  color: #74645a;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0 0 28px;
+}
+
+.service-button {
+  display: inline-block;
+  margin-top: auto;
+  padding: 13px 18px;
+  text-align: center;
+  text-decoration: none;
+  color: #fffaf5;
+  background: #7a1919;
+  border: 1px solid #7a1919;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.service-button:hover {
+  background: #b18a57;
+  border-color: #b18a57;
+  color: #fff;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* MOBIL */
+@media (max-width: 580px) {
+  .services-section {
+    padding: 65px 16px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    min-height: 280px;
+  }
+}
